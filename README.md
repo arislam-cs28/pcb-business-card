@@ -21,7 +21,7 @@ Design Choices:
 - 220nF capacitor
 - NFC Antenna
 
-Price: 
+Price: $3.20 (PCB); $19.81 (Total Price, PCBA) - 5pc
 
 ## Images
 

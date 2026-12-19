@@ -9,7 +9,7 @@ Design Choices:
 - Included proteins as biology is my primary research field
 - Included QRcode to my LinkedIn page so that others can scan
 
-*Guide credits: [Link to Hack Club guide for PCB card making](https://advent.hackclub.com/app/mission/3/#guide-4)
+*Guide credits: [Link to Hack Club guide for PCB card making from <Advent>](https://advent.hackclub.com/app/mission/3/#guide-4)
 
 ## Bill of Materials (BOM)
 
